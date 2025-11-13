@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎯 Game Tebak Angka Modern</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>🎯 Game Tebak Angka</h2>
+    <p>Tebak angka antara <b>1</b> sampai <b>10</b></p>
+
+    <input type="number" id="tebakan" placeholder="Masukkan tebakan..." />
+    <button id="btnTebak">Tebak!</button>
+    <button id="btnReset" style="display:none;">Main Lagi 🔁</button>
+
+    <p id="percobaan">Percobaan: 0</p>
+  </div>
+
+  <div id="popup" class="popup"></div>
+  <canvas id="confetti"></canvas>
+
+  <audio id="soundBenar" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_b5d1a547ab.mp3?filename=success-1-6297.mp3"></audio>
+  <audio id="soundSalah" src="https://cdn.pixabay.com/download/audio/2021/09/06/audio_5b0e7d22e6.mp3?filename=error-126627.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
